@@ -91,3 +91,48 @@ h3 {
     color:var(--azul-capsula);
 
 }
+.header {
+
+    background-color:var(--azul-capsula);
+
+    padding:var(--espacio-medio);
+
+    border-bottom:5px solid var(--naranja-dragon);
+
+}
+
+
+.header__titulo {
+
+    color:var(--amarillo-ki);
+
+}
+.menu {
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+
+.menu__enlace {
+
+    display:block;
+
+    padding:var(--espacio-pequeno);
+
+    text-decoration:none;
+
+    color:white;
+
+}
+
+
+.menu__enlace:hover {
+
+    background-color:var(--naranja-dragon);
+
+    color:black;
+
+}
