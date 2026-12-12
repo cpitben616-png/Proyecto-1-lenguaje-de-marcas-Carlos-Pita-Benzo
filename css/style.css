@@ -1,24 +1,12 @@
-:root {
-
-    --naranja-dragon: #ff9800;
-    --azul-capsula: #1565c0;
-    --amarillo-ki: #ffd600;
-
-    --fondo: #111827;
-    --fondo-tarjeta: #ffffff;
-
-    --texto: #222222;
-    --texto-claro: white;
-
-    --borde: #ff9800;
-
-    --espacio-pequeno: 10px;
-    --espacio-medio: 20px;
-    --espacio-grande: 40px;
-
-    --radio: 15px;
-
-
+:root{
+--naranja-dragon:#ff9800;
+--azul-capsula:#1565c0;
+--amarillo-ki:#ffd600;
+--fondo:#111827;
+--fondo-tarjeta:#ffffff;
+--texto:#ffffff;
+--texto-claro:white;
+--borde:#ff9800;
 }
 * {
 
@@ -191,6 +179,7 @@ h3 {
 .personaje {
 
     background-color: var(--fondo-tarjeta);
+    color:#222222;
 
     border: 3px solid var(--borde);
 
