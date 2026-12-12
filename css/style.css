@@ -219,3 +219,15 @@ h3 {
     margin: auto;
 
 }
+.personaje__datos {
+
+    margin-top: var(--espacio-medio);
+
+}
+
+
+.personaje__nombre {
+
+    color: var(--azul-capsula);
+
+}
