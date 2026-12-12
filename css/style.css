@@ -1,0 +1,14 @@
+:root {
+
+    --color-principal: #ff9800;
+    --color-fondo: white;
+    --color-texto: #222;
+    --color-secundario: #222;
+
+    --espacio-pequeno: 10px;
+    --espacio-medio: 20px;
+    --espacio-grande: 40px;
+
+    --radio: 10px;
+
+}
