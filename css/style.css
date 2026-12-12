@@ -65,27 +65,29 @@ h1,
 h2,
 h3 {
 
-    margin-top: 0;
+    font-weight:bold;
 
 }
 
 
 h1 {
 
-    font-size: 2rem;
+    color:var(--amarillo-ki);
+
+    text-align:center;
 
 }
 
 
 h2 {
 
-    font-size: 1.5rem;
+    color:var(--naranja-dragon);
 
 }
 
 
-p {
+h3 {
 
-    line-height: 1.5;
+    color:var(--azul-capsula);
 
 }
