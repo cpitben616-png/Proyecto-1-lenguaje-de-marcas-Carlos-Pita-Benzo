@@ -260,3 +260,8 @@ text-align:center;
 .tabla-contenedor{
 overflow-x:auto;
 }
+.formulario{
+display:flex;
+flex-direction:column;
+gap:var(--espacio-medio);
+}
