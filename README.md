@@ -35,7 +35,7 @@ Los datos obtenidos son: nombre, raza, género, Ki, Ki máximo, descripción, im
 
 ## Decisiones de marcado
 
-- Se han usado etiquetas semánticas como `<header>`, `<nav class="menu">`, `<main>` y `<footer>` para organizar la página.
+- Se han usado etiquetas semánticas como `<header>`, `<nav class="menu">`, `<main>` y `<footer class="footer">` para organizar la página.
 - En las fichas se han usado campos separados para mostrar correctamente los datos de la API.
 - El formulario usa diferentes controles según el tipo de información.
 

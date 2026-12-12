@@ -136,3 +136,16 @@ h3 {
     color:black;
 
 }
+.footer {
+
+    background-color:var(--azul-capsula);
+
+    color:white;
+
+    text-align:center;
+
+    padding:var(--espacio-medio);
+
+    margin-top:var(--espacio-grande);
+
+}
