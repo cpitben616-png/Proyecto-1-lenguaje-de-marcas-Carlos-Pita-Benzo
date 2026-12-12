@@ -149,3 +149,15 @@ h3 {
     margin-top:var(--espacio-grande);
 
 }
+.contenido {
+
+    padding:var(--espacio-medio);
+
+}
+
+
+.seccion {
+
+    margin-bottom:var(--espacio-grande);
+
+}
