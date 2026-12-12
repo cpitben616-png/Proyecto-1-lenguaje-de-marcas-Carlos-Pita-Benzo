@@ -257,3 +257,6 @@ padding:10px;
 border:1px solid black;
 text-align:center;
 }
+.tabla-contenedor{
+overflow-x:auto;
+}
