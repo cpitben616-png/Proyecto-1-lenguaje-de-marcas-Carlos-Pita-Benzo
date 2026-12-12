@@ -161,3 +161,30 @@ h3 {
     margin-bottom:var(--espacio-grande);
 
 }
+@media (min-width: 768px) {
+
+    .contenido {
+
+        max-width: 1000px;
+
+        margin: 0 auto;
+
+    }
+
+    .menu {
+
+        display: flex;
+
+        justify-content: center;
+
+        gap: 20px;
+
+    }
+
+    .menu__enlace {
+
+        padding: 10px 20px;
+
+    }
+
+}
