@@ -231,3 +231,14 @@ h3 {
     color: var(--azul-capsula);
 
 }
+.boton{
+display:inline-block;
+background-color:var(--naranja-dragon);
+color:black;
+padding:10px 20px;
+border-radius:var(--radio);
+text-decoration:none;
+}
+.boton:hover{
+background-color:var(--amarillo-ki);
+}
