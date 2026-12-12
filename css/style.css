@@ -210,3 +210,12 @@ h3 {
     gap: var(--espacio-medio);
 
 }
+.personaje__imagen {
+
+    width: 150px;
+
+    display: block;
+
+    margin: auto;
+
+}
