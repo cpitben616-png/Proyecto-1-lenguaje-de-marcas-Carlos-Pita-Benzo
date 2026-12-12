@@ -1,15 +1,23 @@
 :root {
 
-    --color-principal: #ff9800;
-    --color-fondo: white;
-    --color-texto: #222;
-    --color-secundario: #222;
+    --naranja-dragon: #ff9800;
+    --azul-capsula: #1565c0;
+    --amarillo-ki: #ffd600;
+
+    --fondo: #111827;
+    --fondo-tarjeta: #ffffff;
+
+    --texto: #222222;
+    --texto-claro: white;
+
+    --borde: #ff9800;
 
     --espacio-pequeno: 10px;
     --espacio-medio: 20px;
     --espacio-grande: 40px;
 
-    --radio: 10px;
+    --radio: 15px;
+
 
 }
 * {
@@ -42,5 +50,33 @@ img {
 a {
 
     color: var(--color-principal);
+
+}
+h1,
+h2,
+h3 {
+
+    margin-top: 0;
+
+}
+
+
+h1 {
+
+    font-size: 2rem;
+
+}
+
+
+h2 {
+
+    font-size: 1.5rem;
+
+}
+
+
+p {
+
+    line-height: 1.5;
 
 }
