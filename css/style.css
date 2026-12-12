@@ -242,3 +242,7 @@ text-decoration:none;
 .boton:hover{
 background-color:var(--amarillo-ki);
 }
+.fichas{
+display:grid;
+gap:var(--espacio-medio);
+}
