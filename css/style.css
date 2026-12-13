@@ -7,6 +7,11 @@
 --texto:#ffffff;
 --texto-claro:white;
 --borde:#ff9800;
+--fuente-principal:Arial, Helvetica, sans-serif;
+--espacio-pequeno:10px;
+--espacio-medio:20px;
+--espacio-grande:40px;
+--radio:15px;
 }
 * {
 
@@ -19,8 +24,7 @@ body {
 
     margin:0;
 
-    font-family: Arial, Helvetica, sans-serif;
-
+    font-family:var(--fuente-principal);
     background-color:var(--fondo);
 
     color:var(--texto);
@@ -264,4 +268,64 @@ border-radius:var(--radio);
 .formulario button{
 padding:10px;
 cursor:pointer;
+}
+/* Responsive */
+.catalogo{
+grid-template-columns:1fr;
+}
+
+@media (min-width:768px){
+
+.catalogo{
+grid-template-columns:repeat(2,1fr);
+}
+
+.fichas{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media (min-width:1200px){
+
+.catalogo{
+grid-template-columns:repeat(4,1fr);
+}
+
+}
+
+/* Modo oscuro automático */
+@media (prefers-color-scheme:dark){
+
+:root{
+--fondo:#111827;
+--texto:#ffffff;
+--fondo-tarjeta:#ffffff;
+}
+
+}
+
+/* Estados interactivos */
+.personaje:hover{
+transform:translateY(-5px);
+transition:transform .2s;
+cursor:pointer;
+}
+
+:focus{
+outline:3px solid var(--amarillo-ki);
+outline-offset:2px;
+}
+
+/* Formulario */
+.formulario input:valid,
+.formulario textarea:valid,
+.formulario select:valid{
+border:2px solid green;
+}
+
+.formulario input:invalid,
+.formulario textarea:invalid,
+.formulario select:invalid{
+border:2px solid red;
 }
